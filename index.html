@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#dc2626" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="LifeCard-QR — Offline-first, client-side AES-GCM encrypted emergency medical QR cards. One scan can save time. Time can save life." />
+    <meta name="application-name" content="LifeCard-QR" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="LifeCard-QR" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="referrer" content="no-referrer" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LifeCard-QR — One scan can save time. Time can save life." />
+    <meta property="og:description" content="Offline-first, client-side AES-GCM encrypted emergency medical QR cards. Privacy-first PWA." />
+    <meta property="og:image" content="/icons/icon-512.png" />
+
+    <!-- Strict CSP: no remote scripts, no eval; Web Crypto only. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    />
+
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+
+    <title>LifeCard-QR — Emergency Medical Profile</title>
+  </head>
+  <body class="bg-ink-50 dark:bg-ink-950 text-ink-900 dark:text-ink-50 antialiased">
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:1rem;font-family:system-ui">
+        LifeCard-QR is a privacy-first PWA and requires JavaScript to render and decrypt your medical profile locally on this device. No data ever leaves your browser.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

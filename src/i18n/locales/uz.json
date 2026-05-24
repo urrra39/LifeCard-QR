@@ -1,0 +1,146 @@
+{
+  "app": {
+    "name": "LifeCard-QR",
+    "slogan": "Bitta skan vaqtni tejaydi. Vaqt — hayotni asraydi.",
+    "tagline": "Oflayn ishlovchi PWA: shifrlangan favqulodda tibbiy QR-kartalar."
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "create": "Yaratish",
+    "github": "GitHub",
+    "language": "Til"
+  },
+  "home": {
+    "headline": "Tibbiy ma’lumotlaringiz — bitta skanda.",
+    "subhead": "Tibbiy xodim oflaynda o‘qiy oladigan QR-kod yarating. Ma’lumotlar AES-GCM 256 bilan brauzerda shifrlanadi va serverga umuman yetib bormaydi.",
+    "ctaCreate": "LifeCard yaratish",
+    "ctaLearn": "Xavfsizlik modeli",
+    "features": {
+      "offline": {
+        "title": "Oflaynda ishlaydi",
+        "body": "Birinchi tashrifdan so‘ng ko‘rib chiquvchi PWA sifatida keshlanadi. Tarmoqsiz skanlang va o‘qing."
+      },
+      "encrypted": {
+        "title": "Uchidan-uchiga shifrlangan",
+        "body": "AES-GCM 256-bit, nativ Web Crypto API. Kalit faqat QR ichida — serverda yo‘q."
+      },
+      "multilang": {
+        "title": "Uch til",
+        "body": "Kasalliklar, allergiyalar va dorilarni English, Русский va Oʻzbekcha tillarida kiriting. Tibbiy xodim o‘z tilida o‘qiydi."
+      },
+      "wallet": {
+        "title": "Chop yoki fon rasmi",
+        "body": "Hamyon o‘lchamidagi PDF-kartochka yoki yuqori sifatli telefon fon rasmini yarating."
+      }
+    }
+  },
+  "form": {
+    "title": "LifeCard yaratish",
+    "stepOf": "{{total}} dan {{current}}-qadam",
+    "languageNote": "Har bir matn maydonini istalgan tillarda kiritishingiz mumkin. Yozayotganda yorliqlarni almashtiring.",
+    "steps": {
+      "identity": "Shaxs",
+      "medical": "Tibbiy",
+      "contacts": "Favqulodda aloqalar",
+      "review": "Tekshirish va yaratish"
+    },
+    "fields": {
+      "fullName": "To‘liq ism",
+      "fullNamePlaceholder": "masalan, Aziza Karimova",
+      "dateOfBirth": "Tug‘ilgan sana",
+      "dateOfBirthHelp": "Ixtiyoriy. Shaxsni tasdiqlashga yordam beradi.",
+      "primaryLanguage": "Asosiy til",
+      "bloodType": "Qon guruhi",
+      "organDonor": "Men ro‘yxatdan o‘tgan a’zo donoriman",
+      "chronicConditions": "Surunkali kasalliklar",
+      "chronicConditionsHelp": "masalan, 1-toifa qandli diabet, astma, epilepsiya.",
+      "allergies": "Allergiyalar",
+      "allergiesHelp": "Dori, oziq-ovqat, atrof-muhit.",
+      "medications": "Hozirgi dorilar",
+      "medicationsHelp": "Dozasi va qabul tartibini kiriting.",
+      "notes": "Tibbiy xodim uchun izoh",
+      "notesHelp": "masalan, «Chap qo‘lida insulin pompasi bor».",
+      "emergencyContact": "Aloqa #{{n}}",
+      "name": "Ism",
+      "relationship": "Kim bo‘ladi",
+      "relationshipPlaceholder": "turmush o‘rtog‘i, ota-ona, shifokor…",
+      "phone": "Telefon (E.164)",
+      "phonePlaceholder": "+998901234567",
+      "addItem": "Qator qo‘shish",
+      "removeItem": "O‘chirish",
+      "addContact": "Aloqa qo‘shish"
+    },
+    "review": {
+      "summary": "Shifrlangan havola namunasi",
+      "summaryHelp": "Aynan shu URL QR-kodga joylanadi. `#` dan keyingi qism — shifrlangan ma’lumotingiz; server uni ko‘rmaydi.",
+      "passwordTitle": "Parol bilan himoya (ixtiyoriy)",
+      "passwordHelp": "Parol bersangiz, QR faqat tuzni saqlaydi — tibbiy xodim parolni kiritib ochadi. Parolsiz kalit QR ichida bo‘ladi.",
+      "password": "Parol",
+      "confirmPassword": "Parolni takrorlang",
+      "generate": "QR va PDF yaratish",
+      "regenerate": "Qaytadan yaratish"
+    },
+    "actions": {
+      "next": "Davom",
+      "back": "Orqaga",
+      "save": "Saqlash va yaratish"
+    },
+    "errors": {
+      "passwordMismatch": "Parollar mos emas.",
+      "passwordTooShort": "Kamida 8 belgi.",
+      "fixErrors": "Iltimos, belgilangan maydonlarni to‘g‘rilang."
+    }
+  },
+  "result": {
+    "title": "LifeCard tayyor",
+    "subtitle": "Kartochkani chop eting va fon rasmini o‘rnating — ikkalasi birgalikda istalgan telefon va batareya holatida ishlaydi.",
+    "downloadPdf": "PDF kartochkani yuklab olish",
+    "downloadWallpaper": "Telefon fon rasmini yuklab olish",
+    "downloadPng": "QR (PNG) yuklab olish",
+    "copyLink": "Havolani nusxalash",
+    "copied": "Havola nusxalandi",
+    "openViewer": "Ko‘rib chiquvchini ochish",
+    "scanHint": "Istalgan QR skaner bilan tekshiring (iOS / Android kamerasi ham yaroqli).",
+    "warning": "URL fragmentini sir tuting. To‘liq havolaga ega bo‘lgan har kim profilingizni ocha oladi."
+  },
+  "view": {
+    "title": "Favqulodda tibbiy karta",
+    "subtitle": "Mahalliy ravishda ochildi. Hech qanday ma’lumot serverga yuborilmadi.",
+    "passwordPrompt": "Bu LifeCard parol bilan himoyalangan. Ochish uchun parolni kiriting.",
+    "passwordPlaceholder": "Parol",
+    "decrypt": "Ochish",
+    "decryptError": "Ochib bo‘lmadi. Parol noto‘g‘ri yoki QR buzilgan.",
+    "missingPayload": "Havolada shifrlangan ma’lumot topilmadi.",
+    "fields": {
+      "bloodType": "Qon guruhi",
+      "organDonor": "A’zo donori",
+      "yes": "Ha",
+      "no": "Yo‘q",
+      "conditions": "Surunkali kasalliklar",
+      "allergies": "Allergiyalar",
+      "medications": "Dorilar",
+      "contacts": "Favqulodda aloqalar",
+      "notes": "Tibbiy xodimga izoh",
+      "born": "Tug‘ilgan"
+    },
+    "callContact": "Qo‘ng‘iroq qilish",
+    "translateTo": "Quyidagi tilda o‘qing"
+  },
+  "errors": {
+    "generic": "Nimadir noto‘g‘ri ketdi.",
+    "tryAgain": "Qayta urinib ko‘ring"
+  },
+  "footer": {
+    "openSource": "Ochiq manba",
+    "security": "Xavfsizlik",
+    "privacy": "Maxfiylik"
+  },
+  "languages": {
+    "en": "Inglizcha",
+    "ru": "Ruscha",
+    "uz": "O‘zbekcha"
+  },
+  "blood": {
+    "unknown": "Noma’lum / tekshirilmagan"
+  }
+}
