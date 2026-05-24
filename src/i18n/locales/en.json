@@ -1,0 +1,146 @@
+{
+  "app": {
+    "name": "LifeCard-QR",
+    "slogan": "One scan can save time. Time can save life.",
+    "tagline": "Offline-first, client-side encrypted emergency medical QR cards."
+  },
+  "nav": {
+    "home": "Home",
+    "create": "Create",
+    "github": "GitHub",
+    "language": "Language"
+  },
+  "home": {
+    "headline": "Your medical truth, ready in one scan.",
+    "subhead": "Generate a tamper-evident QR code that any first responder can read offline. Your data is encrypted in your browser with AES-GCM 256 — it never touches a server.",
+    "ctaCreate": "Create my LifeCard",
+    "ctaLearn": "Read the security model",
+    "features": {
+      "offline": {
+        "title": "Works offline",
+        "body": "After the first visit, the entire viewer is cached as a PWA. Scan, decrypt and read with zero network."
+      },
+      "encrypted": {
+        "title": "End-to-end encrypted",
+        "body": "AES-GCM 256-bit, native Web Crypto API. The decryption key lives only in the QR — never on a server."
+      },
+      "multilang": {
+        "title": "Trilingual",
+        "body": "Enter conditions, allergies and medications in English, Русский and Oʻzbekcha. Responders read in their language."
+      },
+      "wallet": {
+        "title": "Print or carry",
+        "body": "Generate a credit-card-size PDF wallet card or a high-resolution phone wallpaper, ready to print or set."
+      }
+    }
+  },
+  "form": {
+    "title": "Create your LifeCard",
+    "stepOf": "Step {{current}} of {{total}}",
+    "languageNote": "You can fill in each free-text field in any combination of languages. Switch tabs as you type.",
+    "steps": {
+      "identity": "Identity",
+      "medical": "Medical",
+      "contacts": "Emergency contacts",
+      "review": "Review & Generate"
+    },
+    "fields": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "e.g. Aziza Karimova",
+      "dateOfBirth": "Date of birth",
+      "dateOfBirthHelp": "Optional. Helps responders verify identity.",
+      "primaryLanguage": "Primary language",
+      "bloodType": "Blood type",
+      "organDonor": "I am a registered organ donor",
+      "chronicConditions": "Chronic conditions",
+      "chronicConditionsHelp": "e.g. Type 1 diabetes, asthma, epilepsy.",
+      "allergies": "Allergies",
+      "allergiesHelp": "Medication, food, environmental.",
+      "medications": "Current medications",
+      "medicationsHelp": "Include dosage and frequency.",
+      "notes": "Notes for first responders",
+      "notesHelp": "e.g. \"Wears insulin pump on left arm.\"",
+      "emergencyContact": "Emergency contact #{{n}}",
+      "name": "Name",
+      "relationship": "Relationship",
+      "relationshipPlaceholder": "spouse, parent, doctor…",
+      "phone": "Phone (E.164)",
+      "phonePlaceholder": "+998901234567",
+      "addItem": "Add item",
+      "removeItem": "Remove",
+      "addContact": "Add contact"
+    },
+    "review": {
+      "summary": "Encrypted payload preview",
+      "summaryHelp": "This is the exact encoded URL that will be embedded in your QR code. The fragment after `#` is your encrypted payload — the server never sees it.",
+      "passwordTitle": "Password protection (optional)",
+      "passwordHelp": "If you set a password, the QR will only carry a salt — the responder must enter the password to decrypt. If you leave this empty, the key is embedded in the QR itself.",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "generate": "Generate QR & PDF",
+      "regenerate": "Regenerate"
+    },
+    "actions": {
+      "next": "Next",
+      "back": "Back",
+      "save": "Save & Generate"
+    },
+    "errors": {
+      "passwordMismatch": "Passwords do not match.",
+      "passwordTooShort": "Password must be at least 8 characters.",
+      "fixErrors": "Please fix the highlighted fields before continuing."
+    }
+  },
+  "result": {
+    "title": "Your LifeCard is ready",
+    "subtitle": "Print the wallet card. Set the wallpaper. Carry both — together they cover any phone, any battery, any responder.",
+    "downloadPdf": "Download PDF wallet card",
+    "downloadWallpaper": "Download phone wallpaper",
+    "downloadPng": "Download QR (PNG)",
+    "copyLink": "Copy link",
+    "copied": "Link copied to clipboard",
+    "openViewer": "Open viewer",
+    "scanHint": "Test with any QR scanner (built-in iOS / Android camera works).",
+    "warning": "Keep your URL fragment private. Anyone with the full link can decrypt your profile."
+  },
+  "view": {
+    "title": "Emergency Medical Profile",
+    "subtitle": "Decrypted locally. No data was sent to any server.",
+    "passwordPrompt": "This LifeCard is password-protected. Enter the password to decrypt.",
+    "passwordPlaceholder": "Password",
+    "decrypt": "Decrypt",
+    "decryptError": "Could not decrypt. Wrong password or corrupted QR.",
+    "missingPayload": "No encrypted payload was found in this URL.",
+    "fields": {
+      "bloodType": "Blood type",
+      "organDonor": "Organ donor",
+      "yes": "Yes",
+      "no": "No",
+      "conditions": "Chronic conditions",
+      "allergies": "Allergies",
+      "medications": "Medications",
+      "contacts": "Emergency contacts",
+      "notes": "Notes for responders",
+      "born": "Born"
+    },
+    "callContact": "Call",
+    "translateTo": "Read in"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "tryAgain": "Try again"
+  },
+  "footer": {
+    "openSource": "Open source",
+    "security": "Security",
+    "privacy": "Privacy"
+  },
+  "languages": {
+    "en": "English",
+    "ru": "Russian",
+    "uz": "Uzbek"
+  },
+  "blood": {
+    "unknown": "Unknown / not tested"
+  }
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# LifeCard-QR is an offline-first PWA. Encrypted profile payloads only ever
+# live in URL fragments (#...) which are NEVER sent to any server.
